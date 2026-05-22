@@ -1,0 +1,6 @@
+{
+  "name": "薄熙来生平纪实与历史事件数据库",
+  "description": "薄熙来的详细生平、重要历史事件、关联人物介绍及多语言文献参考资料数据库，支持简、繁、英、希四语及RTL布局。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
